@@ -7,12 +7,12 @@
 
 About Me
 
-I'm Ana Beatriz, an 18-year-old Systems Development student at WEG — one of Brazil's largest industrial technology companies.
-I'm focused on building solid foundations across backend development, mobile, and UI/UX, with a strong interest in writing clean, maintainable code and working on real-world applications.
+I'm Ana Beatriz, an 18-year-old Systems Development.
+I'm focused on building solid foundations across backend development, mobile, and UI/UX, with a strong interest in writing clean code, maintainable code and working on real-world applications.
 
 <br>
 
-- Systems Development student at WEG — a Brazilian industrial technology company with global operations
+- Systems Development
 - Core stack: Java, JavaScript/TypeScript, and Kotlin
 - Currently deepening knowledge in Docker, REST APIs, and software architecture principles
 - Interested in Artificial Intelligence and its practical applications in software development
