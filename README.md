@@ -6,13 +6,14 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=26&duration=4000&pause=1000&color=7C3AED&center=true&vCenter=true&random=false&width=600&lines=Hi%2C+I'm+Ana+Beatriz+%F0%9F%91%8B;Systems+Development+Student;Building+things+that+matter.">
 </h1>
 
-<p align="center"><strong>Frontend Development · UI/UX Design · Full-Stack Development</strong></p>
+<p align="center"><strong>Frontend Development with a UI/UX Design Focus · Full-Stack Development</strong></p>
 
 <p align="center">Passionate about creating intuitive digital experiences, combining thoughtful design with clean, maintainable code.</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ana-ribeiro-653a44413/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:ana.bia.oli.ribeiro@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
+  <a href="https://teams.live.com/l/invite/FAAza6O92xvSrq_3Q?v=g1"><img src="https://img.shields.io/badge/Teams-6264A7?style=for-the-badge" alt="Microsoft Teams"></a>
 </p>
 
 <p align="center">
@@ -21,7 +22,7 @@
 
 ## <img src="assets/icons/about.svg" width="20" height="20" alt=""> About Me
 
-I'm a Systems Development graduate with a strong interest in frontend development, UI/UX design, and full-stack web applications.
+I'm a Systems Development graduate with a strong interest in frontend development focused on turning UI/UX designs into intuitive interfaces, as well as full-stack web applications.
 
 Currently working at WEG, I aim to combine my industrial experience with technology to create intuitive, efficient, and meaningful digital solutions.
 
@@ -33,7 +34,7 @@ I'm passionate about clean code, modern interfaces, software architecture, and t
 
 ## <img src="assets/icons/experience.svg" width="20" height="20" alt=""> Professional Experience
 
-- **WEG — Industrial Environment**<br>Technical data analysis · Component identification · Technical documentation · Material data management.
+- **WEG — Industrial Environment**<br>Technical data analysis · Component identification · Reading technical drawings · Technical documentation · Material data management.
 
 ## <img src="assets/icons/stack.svg" width="20" height="20" alt=""> Tech Stack
 
