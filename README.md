@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=26&duration=4000&pause=1000&color=7C3AED&center=true&vCenter=true&random=false&width=600&lines=Hi%2C+I'm+Ana+Beatriz+%F0%9F%91%8B;Systems+Development+Student;Building+things+that+matter.">
 </h1>
 
-<p align="center"><strong>Frontend Development with a UI/UX Design Focus · Full-Stack Development</strong></p>
+<p align="center"><strong>Full-Stack Development</strong></p>
 
 <p align="center">Passionate about creating intuitive digital experiences, combining thoughtful design with clean, maintainable code.</p>
 
