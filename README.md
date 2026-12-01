@@ -11,7 +11,7 @@
 <p align="center">Passionate about creating intuitive digital experiences, combining thoughtful design with clean, maintainable code.</p>
 
 <p align="center">
-  <a href="https://github.com/Ana-bo-Ribeiro"><img src="https://img.shields.io/badge/GitHub-21262D?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/ana-ribeiro-653a44413/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:ana.bia.oli.ribeiro@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
 </p>
 

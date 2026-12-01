@@ -6,6 +6,14 @@
       <stop offset="1" stop-color="#181024"/>
     </linearGradient>
   </defs>
-  <path fill="url(#purple)" opacity=".6" d="M0 20C205 62 321 10 512 30S855 31 1000 42V76H0Z"/>
-  <path fill="url(#purple)" d="M0 51C167 37 302 54 500 33S844 -11 1000 9V76H0Z"/>
+  <path fill="url(#purple)" opacity=".6" d="M0 20C205 62 321 10 512 30S855 31 1000 42V76H0Z">
+    <animate attributeName="d" dur="13s" repeatCount="indefinite"
+      values="M0 20C205 62 321 10 512 30S855 31 1000 42V76H0Z;M0 28C205 49 321 22 512 22S855 47 1000 34V76H0Z;M0 20C205 62 321 10 512 30S855 31 1000 42V76H0Z"
+      keyTimes="0;0.5;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1"/>
+  </path>
+  <path fill="url(#purple)" d="M0 51C167 37 302 54 500 33S844 -11 1000 9V76H0Z">
+    <animate attributeName="d" dur="10s" repeatCount="indefinite"
+      values="M0 51C167 37 302 54 500 33S844 -11 1000 9V76H0Z;M0 45C167 48 302 37 500 40S844 0 1000 16V76H0Z;M0 51C167 37 302 54 500 33S844 -11 1000 9V76H0Z"
+      keyTimes="0;0.5;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1"/>
+  </path>
 </svg>
