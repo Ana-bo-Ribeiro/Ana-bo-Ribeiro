@@ -22,7 +22,7 @@
 
 ## <img src="assets/icons/about.svg" width="20" height="20" alt=""> About Me
 
-I'm a Systems Development graduate with a strong interest in frontend development focused on turning UI/UX designs into intuitive interfaces, as well as full-stack web applications.
+I'm a Systems Development graduate with a strong interest in full-stack web applications.
 
 Currently working at WEG, I aim to combine my industrial experience with technology to create intuitive, efficient, and meaningful digital solutions.
 
