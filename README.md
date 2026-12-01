@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/Ana-bo-Ribeiro"><img src="https://img.shields.io/badge/GitHub-21262D?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
-  <a href="mailto:ana_bo_ribeiro@estudante.sesisenai.org.br"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
+  <a href="mailto:ana.bia.oli.ribeiro@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
 </p>
 
 <p align="center">
@@ -42,7 +42,6 @@ I'm passionate about clean code, modern interfaces, software architecture, and t
 <p>
   <img src="https://skillicons.dev/icons?i=vscode&amp;theme=dark" width="48" height="48" alt="Visual Studio Code">
   <img src="https://skillicons.dev/icons?i=idea&amp;theme=dark" width="48" height="48" alt="IntelliJ IDEA">
-  <img src="https://skillicons.dev/icons?i=eclipse&amp;theme=dark" width="48" height="48" alt="Eclipse">
   <img src="https://skillicons.dev/icons?i=androidstudio&amp;theme=dark" width="48" height="48" alt="Android Studio">
   <img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="48" height="48" alt="Git">
   <img src="https://skillicons.dev/icons?i=linux&amp;theme=dark" width="48" height="48" alt="Linux">
